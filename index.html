@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTravel Academy - أكاديمية السفر</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #f5f7fa; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header { background: #0033a0; color: white; padding: 1rem 0; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; list-style: none; }
+        .nav-links li { margin: 0 15px; }
+        .nav-links a { color: white; text-decoration: none; }
+        .hero { background: #00a0e0; color: white; padding: 80px 0; text-align: center; }
+        .btn { background: #ff6b00; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; }
+        .features { padding: 80px 0; background: white; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-card { background: #f8f9fa; padding: 30px; border-radius: 10px; text-align: center; }
+        footer { background: #333; color: white; padding: 50px 0; text-align: center; }
+        
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; }
+            .nav-links { margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">iTRAVEL ACADEMY</div>
+                <ul class="nav-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#courses">الدورات</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>أكاديمية iTravel للسياحة والسفر</h1>
+            <p>Travel For Training & Consulting</p>
+            <a href="#courses" class="btn">اكتشف دوراتنا</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>دوراتنا التدريبية</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>دبلوم إدارة السياحة</h3>
+                    <p>برنامج متكامل لإدارة المنشآت السياحية</p>
+                </div>
+                <div class="feature-card">
+                    <h3>أنظمة الحجوزات</h3>
+                    <p>احترف أنظمة Amadeus للحجوزات</p>
+                </div>
+                <div class="feature-card">
+                    <h3>إدارة الفنادق</h3>
+                    <p>تخصص في إدارة المنشآت الفندقية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h3>iTRAVEL ACADEMY</h3>
+            <p>Travel For Training & Consulting</p>
+            <p>info@itravelacademy.org</p>
+            <p>© 2024 جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+</body>
+</html>
